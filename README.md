@@ -1,35 +1,31 @@
 # Queenland
 
-**Queenland** is a luxury bridal and eveningwear fashion brand founded in 2011 by designer **Noshin Zolfaghari**.
+**Queenland** is a website for a fashion brand specializing in bridal, engagement, and formal wear.
 
-Based in Elahiyeh, Tehran, Queenland specializes in European and Arabic bridal couture, combining classic elegance, modern sophistication, and handcrafted embellishments.
+The project was developed to showcase the brand's products and collections, present its design style, and provide customers with an online platform to explore its offerings and connect with the brand.
 
-## About the Brand
+## About the Project
 
-Queenland creates distinctive gowns and fashion pieces designed to celebrate beauty, confidence, and individuality. Its design philosophy brings together royal elegance and contemporary minimalism, with carefully crafted details that give every piece its own character.
+Queenland is a fashion brand specializing in bridal and formal clothing, with its operations dating back to 2011.
 
-The brand serves clients in **Dubai, Germany, the United States, Australia, Canada, and Italy**.
+The website serves as a platform to showcase the brand's products and collections, introduce its design style, and provide customers with relevant information.
 
-## Collections
+## Product Categories
 
-- Bridal Gowns
+- Bridal Dresses
 - Engagement Dresses
-- Evening Dresses
-- Formal Wear
+- Formal Dresses
+- Evening Wear
 - Capes
-- Veils
+- Bridal Veils
 - Abayas
 - Shoes
 
-## Technology Stack
+## Technologies Used
 
-- **Next.js** — Full-stack web framework
-- **MySQL** — Relational database
+- **Next.js** — Frontend development and server-side functionality
+- **MySQL** — Database management and data storage
 
 ## Live Website
 
 [queenlandvip.com](https://queenlandvip.com)
-
----
-
-*Every woman deserves to feel like a queen.*
